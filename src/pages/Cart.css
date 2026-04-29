@@ -1,0 +1,101 @@
+.cart-page { padding: 40px 0 60px; }
+
+.cart-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+@media (min-width: 1024px) {
+  .cart-layout { flex-direction: row; align-items: flex-start; gap: 32px; }
+  .cart-items-col { flex: 1; display: flex; flex-direction: column; gap: 20px; }
+  .cart-summary-col { flex: 0 0 340px; position: sticky; top: 88px; }
+}
+
+.empty-cart,
+.paid-box {
+  padding: 80px 32px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.empty-cart h2, .paid-box h2 { font-family: var(--font-display); font-size: 1.5rem; font-weight: 700; color: var(--charcoal); }
+.empty-cart p, .paid-box p { font-size: 0.9rem; color: var(--muted); }
+
+/* Cart items */
+.cart-items { padding: 24px; }
+.cart-items h3 { font-size: 1rem; font-weight: 700; color: var(--charcoal); margin-bottom: 20px; }
+
+.cart-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--border);
+}
+.cart-item:last-child { border-bottom: none; }
+
+.cart-item-color {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.cart-item-color span { color: white; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.5px; }
+
+.cart-item-info { flex: 1; }
+.cart-item-info h4 { font-size: 0.95rem; font-weight: 700; color: var(--charcoal); margin-bottom: 2px; }
+.cart-item-info p { font-size: 0.82rem; color: var(--crimson); font-weight: 600; margin-bottom: 10px; }
+
+.qty-controls { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+.qty-controls button {
+  width: 30px; height: 30px;
+  border: 1.5px solid var(--border);
+  border-radius: 6px;
+  font-size: 1rem; font-weight: 700;
+  color: var(--charcoal);
+  display: flex; align-items: center; justify-content: center;
+  transition: all var(--transition);
+}
+.qty-controls button:hover { border-color: var(--crimson); color: var(--crimson); }
+.qty-controls span { font-weight: 700; font-size: 0.95rem; min-width: 24px; text-align: center; }
+
+.item-total { font-size: 0.95rem !important; font-weight: 700 !important; color: var(--charcoal) !important; }
+
+.remove-btn { display: flex; align-items: center; gap: 4px; font-size: 0.75rem; color: var(--muted); transition: color var(--transition); flex-shrink: 0; }
+.remove-btn:hover { color: var(--ember); }
+
+/* Delivery select */
+.delivery-select { padding: 24px; }
+.delivery-select h3 { font-size: 0.95rem; font-weight: 700; color: var(--charcoal); margin-bottom: 16px; }
+
+.zone-option { display: flex; align-items: center; gap: 12px; padding: 12px 0; cursor: pointer; border-bottom: 1px solid var(--border); }
+.zone-option:last-child { border-bottom: none; }
+.zone-option input[type="radio"] { accent-color: var(--crimson); width: 16px; height: 16px; }
+.zone-option span:nth-child(2) { flex: 1; font-size: 0.9rem; color: var(--charcoal); }
+.zone-price { font-size: 0.88rem; font-weight: 600; color: var(--crimson); }
+
+/* Summary */
+.order-summary { padding: 28px 24px; }
+.order-summary h3 { font-size: 1rem; font-weight: 700; color: var(--charcoal); margin-bottom: 18px; }
+
+.summary-row { display: flex; justify-content: space-between; font-size: 0.9rem; color: var(--slate); padding: 7px 0; }
+.summary-row.total { border-top: 2px solid var(--border); margin-top: 10px; padding-top: 16px; font-size: 1.15rem; font-weight: 700; color: var(--crimson); }
+
+.promo-row { margin: 18px 0; }
+.promo-link { font-size: 0.82rem; color: var(--crimson); text-decoration: underline; }
+
+.payment-methods { text-align: center; margin-top: 18px; }
+.payment-methods p { font-size: 0.78rem; color: var(--muted); margin-bottom: 10px; }
+
+.payment-icons { display: flex; justify-content: center; gap: 8px; margin-bottom: 10px; }
+.pay-icon { width: 40px; height: 26px; background: #1A1F71; border-radius: 4px; display: flex; align-items: center; justify-content: center; color: white; font-size: 0.7rem; font-weight: 700; }
+
+.secure-badge { display: flex; align-items: center; justify-content: center; gap: 6px; font-size: 0.78rem; color: var(--green); font-weight: 600; }
+.continue-link { display: block; text-align: center; font-size: 0.82rem; color: var(--crimson); margin-top: 14px; text-decoration: underline; }

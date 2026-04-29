@@ -1,0 +1,76 @@
+.pack-card {
+  overflow: hidden;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.pack-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.pack-header {
+  background: var(--crimson);
+  padding: 24px 20px;
+  text-align: center;
+  position: relative;
+}
+
+.pack-header .badge {
+  margin-bottom: 12px;
+}
+
+.pack-title {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 900;
+  color: white;
+  letter-spacing: -0.5px;
+}
+
+.pack-body {
+  padding: 20px;
+}
+
+.pack-subtitle {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--crimson);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.pack-items {
+  list-style: none;
+  margin-bottom: 18px;
+}
+
+.pack-items li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 0.88rem;
+  color: var(--slate);
+  padding: 3px 0;
+  line-height: 1.4;
+}
+
+.pack-dot {
+  color: var(--crimson);
+  font-weight: 700;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.pack-price-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.pack-badge-text {
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin-left: 4px;
+}
